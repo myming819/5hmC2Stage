@@ -1,0 +1,12 @@
+{
+  "fasta": {
+    "path": "GRCm38.fa",
+    "size": 2785490220,
+    "mtime_ns": 1757046927586860500
+  },
+  "islands": {
+    "path": "mm10_cpgIslandExt.txt",
+    "size": 1073122,
+    "mtime_ns": 1624789809000000000
+  }
+}

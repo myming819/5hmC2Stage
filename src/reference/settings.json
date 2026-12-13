@@ -1,0 +1,29 @@
+{
+  "dataset": "both",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "threads": 4,
+  "folds": 5,
+  "prior_iters": 180,
+  "rounds": 350,
+  "bootstrap": 500,
+  "resample": 20,
+  "cache_dir": null,
+  "skip_q75": false,
+  "quick": false,
+  "include_predictions": false,
+  "pbmc_features": null,
+  "pbmc_wide": null,
+  "brain_fasta": null,
+  "pbmc_fasta": null,
+  "brain_gtf": null,
+  "pbmc_gtf": null,
+  "brain_wig_dir": null,
+  "pbmc_wig_dir": null,
+  "brain_cpg_islands": null,
+  "pbmc_cpg_islands": null,
+  "script_sha256": "a8a7a174e75bebadab69209d9bd22628207f48d53c2cc606dbc8dd254c9f26e3"
+}

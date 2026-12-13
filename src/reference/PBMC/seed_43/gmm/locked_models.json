@@ -1,0 +1,382 @@
+{
+  "endpoint": "gmm",
+  "criterion": "all clear paired development AP; historical membership not used",
+  "primary_candidate": "ensemble_full_lite",
+  "prespecified_reference": "full_tuned",
+  "models": {
+    "full_tuned": {
+      "mode": "full",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 174.70375780000177,
+      "dev_predict_seconds": 2.768599600000016,
+      "matrix_build_seconds": 2.7624561000011454,
+      "dev_ap": 0.1454424191020121
+    },
+    "direct_tuned": {
+      "mode": "direct",
+      "keys": [],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 169.1551419999996,
+      "dev_predict_seconds": 2.826455700000224,
+      "matrix_build_seconds": 2.1712121999989904,
+      "dev_ap": 0.14472957078141052
+    },
+    "dynamic_tuned": {
+      "mode": "dynamic",
+      "keys": [],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 32.4214624999986,
+      "dev_predict_seconds": 2.5673245000034512,
+      "matrix_build_seconds": 0.6005578000003879,
+      "dev_ap": 0.14379056104824905
+    },
+    "lite_tuned": {
+      "mode": "dynamic",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 34.572183499996754,
+      "dev_predict_seconds": 2.530220599997847,
+      "matrix_build_seconds": 0.7245942999979889,
+      "dev_ap": 0.14472074147154454
+    },
+    "direct_cat": {
+      "mode": "direct",
+      "keys": [],
+      "algo": "cat",
+      "config": {
+        "rounds": 350,
+        "lr": 0.05,
+        "policy": "natural",
+        "reg": 5.0,
+        "frac": 0.8,
+        "leaves": 31,
+        "child": 80,
+        "depth": 6
+      },
+      "sub": null,
+      "fit_seconds": 257.00528140000097,
+      "dev_predict_seconds": 0.5672812999982852,
+      "matrix_build_seconds": 2.0453567000004114,
+      "dev_ap": 0.14509289076919835
+    },
+    "direct_xgb": {
+      "mode": "direct",
+      "keys": [],
+      "algo": "xgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 5.0,
+        "frac": 0.9,
+        "leaves": 63,
+        "child": 80,
+        "depth": 6
+      },
+      "sub": null,
+      "fit_seconds": 288.49249639999834,
+      "dev_predict_seconds": 4.4342866000006325,
+      "matrix_build_seconds": 2.3273159000018495,
+      "dev_ap": 0.14444567294661234
+    },
+    "direct_matched": {
+      "mode": "direct",
+      "keys": [],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 180.38096349999978,
+      "dev_predict_seconds": 2.8605385000009846,
+      "matrix_build_seconds": 1.6601766999992833,
+      "dev_ap": 0.14472957078141052
+    },
+    "dynamic_matched": {
+      "mode": "dynamic",
+      "keys": [],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 32.297825900001044,
+      "dev_predict_seconds": 2.5377861999986635,
+      "matrix_build_seconds": 0.6074458000002778,
+      "dev_ap": 0.14379056104824905
+    },
+    "full_fixed": {
+      "mode": "full",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 350,
+        "lr": 0.05,
+        "policy": "sqrt",
+        "reg": 5.0,
+        "frac": 0.8,
+        "leaves": 31,
+        "child": 80,
+        "depth": 4
+      },
+      "sub": null,
+      "fit_seconds": 100.25181990000056,
+      "dev_predict_seconds": 1.4424025000007532,
+      "matrix_build_seconds": 1.959754100000282,
+      "dev_ap": 0.14381576328968132
+    },
+    "lite_no_interactions": {
+      "mode": "dynamic_ps_only",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": null,
+      "fit_seconds": 32.541727199997695,
+      "dev_predict_seconds": 2.581565700002102,
+      "matrix_build_seconds": 0.6120512000015879,
+      "dev_ap": 0.1447404741405377
+    },
+    "bypass_8": {
+      "mode": "full",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": [
+        162,
+        15,
+        17,
+        98,
+        163,
+        263,
+        180,
+        272
+      ],
+      "fit_seconds": 59.76895399999921,
+      "dev_predict_seconds": 2.556791599999997,
+      "matrix_build_seconds": 0.9100030000008701,
+      "dev_ap": 0.14520112800132573
+    },
+    "bypass_16": {
+      "mode": "full",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": [
+        162,
+        15,
+        17,
+        98,
+        163,
+        263,
+        180,
+        272,
+        102,
+        240,
+        193,
+        5,
+        164,
+        273,
+        16,
+        202
+      ],
+      "fit_seconds": 57.52758910000193,
+      "dev_predict_seconds": 2.6061745999977575,
+      "matrix_build_seconds": 0.9524576000003435,
+      "dev_ap": 0.14550354974000762
+    },
+    "bypass_32": {
+      "mode": "full",
+      "keys": [
+        "PS_gmm"
+      ],
+      "algo": "lgb",
+      "config": {
+        "rounds": 700,
+        "lr": 0.025,
+        "policy": "natural",
+        "reg": 10.0,
+        "frac": 0.9,
+        "leaves": 15,
+        "child": 80,
+        "depth": 3
+      },
+      "sub": [
+        162,
+        15,
+        17,
+        98,
+        163,
+        263,
+        180,
+        272,
+        102,
+        240,
+        193,
+        5,
+        164,
+        273,
+        16,
+        202,
+        204,
+        8,
+        171,
+        252,
+        265,
+        274,
+        4,
+        223,
+        214,
+        184,
+        192,
+        206,
+        221,
+        229,
+        268,
+        271
+      ],
+      "fit_seconds": 65.98182240000096,
+      "dev_predict_seconds": 2.5211702000015066,
+      "matrix_build_seconds": 1.1018996999991941,
+      "dev_ap": 0.14519068606299435
+    }
+  },
+  "blends": [
+    {
+      "name": "fused_dynamic_prior",
+      "left": "dynamic_tuned",
+      "right": "PS_gmm",
+      "w": 0.5,
+      "prior": true
+    },
+    {
+      "name": "ensemble_full_lite",
+      "left": "full_tuned",
+      "right": "lite_tuned",
+      "w": 0.5,
+      "prior": false
+    },
+    {
+      "name": "direct_ensemble_control",
+      "left": "direct_tuned",
+      "right": "dynamic_tuned",
+      "w": 0.5,
+      "prior": false
+    }
+  ],
+  "development_ap": {
+    "full_tuned": 0.14544241101245953,
+    "direct_tuned": 0.14472956033582757,
+    "dynamic_tuned": 0.14379054689764503,
+    "lite_tuned": 0.14472073519933337,
+    "direct_cat": 0.14509288939195314,
+    "direct_xgb": 0.14444567294661234,
+    "direct_matched": 0.14472956033582757,
+    "dynamic_matched": 0.14379054689764503,
+    "full_fixed": 0.14381575588620904,
+    "lite_no_interactions": 0.144740471936758,
+    "bypass_8": 0.1452011222668042,
+    "bypass_16": 0.1455035543482817,
+    "bypass_32": 0.1451906752279094,
+    "fused_dynamic_prior": 0.1443691721079703,
+    "ensemble_full_lite": 0.14577212335842799,
+    "direct_ensemble_control": 0.14514536495233255
+  }
+}

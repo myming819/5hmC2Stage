@@ -1,0 +1,12 @@
+{
+  "fasta": {
+    "path": "hg38.fa",
+    "size": 3273481150,
+    "mtime_ns": 1389848177000000000
+  },
+  "islands": {
+    "path": "hg38_cpgIslandExt.txt",
+    "size": 2041671,
+    "mtime_ns": 1749394780505364000
+  }
+}

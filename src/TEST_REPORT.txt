@@ -1,0 +1,7 @@
+Validation performed when assembling the release package:
+- Primary benchmark source SHA256 matches the original run settings: a8a7a174e75bebadab69209d9bd22628207f48d53c2cc606dbc8dd254c9f26e3.
+- The six archived feature manifests contain 87/77 Stage-2 inputs for lite_tuned, as reported in the revised manuscript.
+- All top-level Python files pass syntax compilation; both new command-line entry points import and display help.
+- Synthetic prepared-input archive round trip preserves numerical values, NaNs, array dtypes, coordinates and split membership; file checksums pass.
+- Original targeted benchmark synthetic integration test passed, including GMM and Q75, block cross-fitting, model comparisons and balanced evaluation.
+- The full real-data export and the new prepared-input replay entry point have not been executed on the real Brain/PBMC matrices in this environment. The original local data and dependencies are required for the export. Inspect the exported status and replay comparison before claiming exact reproduction.

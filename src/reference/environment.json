@@ -1,0 +1,7 @@
+{
+  "python": "3.9.1",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "lightgbm": "4.6.0"
+}
